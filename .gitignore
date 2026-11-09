@@ -1,0 +1,22 @@
+# Dependencias
+/node_modules
+
+# Compilado
+/dist
+/coverage
+*.tsbuildinfo
+
+# Entornos: los valores reales nunca van al repositorio
+.env
+.env.development
+.env.production
+!.env.example
+
+# Scripts de desarrollo locales (no se publican)
+/scripts
+
+# Migraciones generadas NO se ignoran: drizzle/ se versiona
+
+# Sistema
+.DS_Store
+Thumbs.db
